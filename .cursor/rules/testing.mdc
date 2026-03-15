@@ -1,0 +1,8 @@
+---
+description: Testing expectations for deepstack-generated projects and stack changes.
+alwaysApply: false
+---
+
+- Add or update tests when changing stack generation behavior.
+- Prefer focused unit and integration tests first, then smoke tests for critical flows.
+- When generated files change intentionally, update fixtures or snapshots in the same change.

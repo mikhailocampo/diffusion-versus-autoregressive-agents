@@ -1,0 +1,5 @@
+{
+	"setup-worktree-unix": [
+		"if [ -f package.json ]; then bun install || true; fi"
+	]
+}

@@ -1,0 +1,9 @@
+---
+description: Core deepstack conventions for repo-local stack usage and agent behavior.
+alwaysApply: true
+---
+
+- Read `AGENTS.md` and `.deepstack.json` before changing stack-managed files.
+- Prefer local materialized stack files over assumptions or generic patterns.
+- Keep changes explicit and readable.
+- When stack files look stale or inconsistent, run `bunx @deepcontext/deepstack doctor` before inventing fixes.

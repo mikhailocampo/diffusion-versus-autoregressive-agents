@@ -1,0 +1,11 @@
+{
+	"version": 1,
+	"hooks": {
+		"afterFileEdit": [
+			{
+				"type": "prompt",
+				"prompt": "Did this edit touch generated stack files or tests that should be kept in sync? If yes, remind the agent to update the related files."
+			}
+		]
+	}
+}

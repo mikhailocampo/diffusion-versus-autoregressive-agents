@@ -1,0 +1,14 @@
+{
+  "stack": "deepstack",
+  "stackVersion": "0.1.0",
+  "template": "next-ts",
+  "features": [
+    "review",
+    "qa",
+    "retro",
+    "release",
+    "browserQa"
+  ],
+  "provisionedBy": "init",
+  "lastValidatedAt": "2026-03-15T17:33:11.913Z"
+}
